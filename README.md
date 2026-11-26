@@ -12,7 +12,7 @@ One line in the voice of an elevator that has had enough: going up? I have gone 
 node main.ts
 ```
 
-Writes the line to `/output/entry.txt` (112 characters, one line, deterministic).
+Writes the line to `/output/entry.txt` (108 characters, one line, deterministic).
 
 ---
 
